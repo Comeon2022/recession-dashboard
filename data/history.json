@@ -493,5 +493,13 @@
     "risk_score": 42,
     "regime": "Slowdown",
     "score_model_version": 2
+  },
+  {
+    "date": "2026-12-11",
+    "total_score": 10,
+    "max_score": 24,
+    "risk_score": 42,
+    "regime": "Slowdown",
+    "score_model_version": 2
   }
 ]
