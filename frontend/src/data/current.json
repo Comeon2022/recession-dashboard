@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:57:26Z",
+  "generated_at": "2026-12-15T11:12:48Z",
   "score_model_version": 2,
   "country": "United States",
   "total_score": 10,
@@ -8,8 +8,8 @@
   "regime": "Slowdown",
   "summary": "Labor-market weakness is visible, while housing, credit, and market-fragility indicators add context to the cycle.",
   "yield_curve_regime": {
-    "spread_2s10s_bp": 15.0,
-    "spread_3m10y_bp": 51.0,
+    "spread_2s10s_bp": 14.0,
+    "spread_3m10y_bp": 47.0,
     "deepest_2s10s_inversion_bp": -241.0,
     "deepest_3m10y_inversion_bp": -189.0,
     "inversion_start_date": "2022-07-06",
@@ -17,106 +17,106 @@
     "months_since_uninversion": 27,
     "curve_phase": "positive_no_recent_inversion",
     "steepening_type": "neutral_or_mixed",
-    "delta_2y_20d_bp": 5.0,
-    "delta_10y_20d_bp": -5.0,
+    "delta_2y_20d_bp": -12.0,
+    "delta_10y_20d_bp": -22.0,
     "spread_change_20d_bp": -10.0,
     "treasury_yields": {
-      "DGS1": 4.7,
-      "DGS2": 4.78,
-      "DGS5": 4.78,
-      "DGS10": 4.93,
-      "DGS30": 5.3
+      "DGS1": 4.69,
+      "DGS2": 4.74,
+      "DGS5": 4.73,
+      "DGS10": 4.88,
+      "DGS30": 5.26
     }
   },
   "treasury_curve": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "mixed_dates": false,
     "tenors": [
       {
         "label": "1M",
         "series_id": "DGS1MO",
         "yield": 4.29,
-        "observation_date": "2026-12-10"
+        "observation_date": "2026-12-11"
       },
       {
         "label": "3M",
         "series_id": "DGS3MO",
-        "yield": 4.36,
-        "observation_date": "2026-12-10"
+        "yield": 4.37,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "6M",
         "series_id": "DGS6MO",
-        "yield": 4.54,
-        "observation_date": "2026-12-10"
+        "yield": 4.55,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "1Y",
         "series_id": "DGS1",
-        "yield": 4.7,
-        "observation_date": "2026-12-10"
+        "yield": 4.69,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "2Y",
         "series_id": "DGS2",
-        "yield": 4.78,
-        "observation_date": "2026-12-10"
+        "yield": 4.74,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "3Y",
         "series_id": "DGS3",
-        "yield": 4.75,
-        "observation_date": "2026-12-10"
+        "yield": 4.72,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "5Y",
         "series_id": "DGS5",
-        "yield": 4.78,
-        "observation_date": "2026-12-10"
+        "yield": 4.73,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "7Y",
         "series_id": "DGS7",
-        "yield": 4.84,
-        "observation_date": "2026-12-10"
+        "yield": 4.8,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "10Y",
         "series_id": "DGS10",
-        "yield": 4.93,
-        "observation_date": "2026-12-10"
+        "yield": 4.88,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "20Y",
         "series_id": "DGS20",
-        "yield": 5.35,
-        "observation_date": "2026-12-10"
+        "yield": 5.3,
+        "observation_date": "2026-12-11"
       },
       {
         "label": "30Y",
         "series_id": "DGS30",
-        "yield": 5.3,
-        "observation_date": "2026-12-10"
+        "yield": 5.26,
+        "observation_date": "2026-12-11"
       }
     ],
     "spreads": [
       {
         "id": "10Y_3M",
         "label": "10Y - 3M",
-        "percentage_points": 0.57,
-        "basis_points": 57.0
+        "percentage_points": 0.51,
+        "basis_points": 51.0
       },
       {
         "id": "10Y_2Y",
         "label": "10Y - 2Y",
-        "percentage_points": 0.15,
-        "basis_points": 15.0
+        "percentage_points": 0.14,
+        "basis_points": 14.0
       },
       {
         "id": "30Y_5Y",
         "label": "30Y - 5Y",
-        "percentage_points": 0.52,
-        "basis_points": 52.0
+        "percentage_points": 0.53,
+        "basis_points": 53.0
       },
       {
         "id": "30Y_2Y",
@@ -127,67 +127,67 @@
       {
         "id": "30Y_10Y",
         "label": "30Y - 10Y",
-        "percentage_points": 0.37,
-        "basis_points": 37.0
+        "percentage_points": 0.38,
+        "basis_points": 38.0
       }
     ],
     "shape": "normal_upward",
     "shape_rule": "steep requires 10Y-3M >= 100 bp plus upward 30Y-5Y slope; otherwise positive upward curves are normal_upward",
     "dynamics": {
       "1M": {
-        "1D": -1.0,
-        "5D": 0.0,
-        "20D": 24.0
+        "1D": 0.0,
+        "5D": 1.0,
+        "20D": 17.0
       },
       "3M": {
-        "1D": -2.0,
-        "5D": 2.0,
-        "20D": 6.0
-      },
-      "6M": {
-        "1D": 0.0,
-        "5D": 2.0,
-        "20D": 16.0
-      },
-      "1Y": {
-        "1D": 0.0,
-        "5D": -1.0,
-        "20D": 14.0
-      },
-      "2Y": {
-        "1D": 0.0,
-        "5D": -8.0,
+        "1D": 1.0,
+        "5D": 3.0,
         "20D": 5.0
       },
-      "3Y": {
+      "6M": {
         "1D": 1.0,
-        "5D": -14.0,
-        "20D": 1.0
+        "5D": 4.0,
+        "20D": 13.0
+      },
+      "1Y": {
+        "1D": -1.0,
+        "5D": 2.0,
+        "20D": 4.0
+      },
+      "2Y": {
+        "1D": -4.0,
+        "5D": -5.0,
+        "20D": -12.0
+      },
+      "3Y": {
+        "1D": -3.0,
+        "5D": -9.0,
+        "20D": -18.0
       },
       "5Y": {
-        "1D": 0.0,
-        "5D": -14.0,
-        "20D": -3.0
+        "1D": -5.0,
+        "5D": -12.0,
+        "20D": -22.0
       },
       "7Y": {
-        "1D": 0.0,
-        "5D": -15.0,
-        "20D": -5.0
+        "1D": -4.0,
+        "5D": -11.0,
+        "20D": -22.0
       },
       "10Y": {
-        "1D": 1.0,
-        "5D": -15.0,
-        "20D": -5.0
+        "1D": -5.0,
+        "5D": -13.0,
+        "20D": -22.0
       },
       "20Y": {
-        "1D": 0.0,
+        "1D": -5.0,
         "5D": -12.0,
-        "20D": -4.0
+        "20D": -18.0
       },
       "30Y": {
-        "1D": -1.0,
-        "5D": -12.0,
-        "20D": -5.0
+        "1D": -4.0,
+        "5D": -11.0,
+        "20D": -17.0
       }
     },
     "movement": "mixed",
@@ -413,10 +413,9 @@
   },
   "current_stress": {
     "version": "v1",
-    "state": "Early Stress",
-    "active_confirmations": 2,
+    "state": "Calm / No Break",
+    "active_confirmations": 1,
     "active_signal_ids": [
-      "volatility-release",
       "credit-conditions-confirmation"
     ],
     "market_confirmation_active": true,
@@ -424,14 +423,14 @@
       {
         "id": "volatility-release",
         "name": "Volatility Release",
-        "state": "stress",
-        "value": 26.23,
-        "display_value": "26.23 | 20D avg 23.99 | 20D change +7.53",
+        "state": "watch",
+        "value": 23.25,
+        "display_value": "23.25 | 20D avg 24.18 | 20D change +3.95",
         "explanation": "VIX release relative to its level and 20-day baseline.",
-        "observation_date": "2026-12-10",
+        "observation_date": "2026-12-11",
         "market_confirmation": true,
-        "average20": 23.985500000000002,
-        "change20": 7.530000000000001
+        "average20": 24.183,
+        "change20": 3.9499999999999993
       },
       {
         "id": "financial-stress-confirmation",
@@ -478,7 +477,7 @@
         "name": "Rapid Bull Steepening",
         "state": "calm",
         "value": 0,
-        "display_value": "2Y 20D +5.0 bp | spread 20D -10.0 bp",
+        "display_value": "2Y 20D -12.0 bp | spread 20D -10.0 bp",
         "explanation": "Potential slowdown / Fed-response confirmation when short rates fall rapidly and the curve widens.",
         "observation_date": null,
         "rapid_bull_steepening": false,
@@ -486,7 +485,7 @@
       }
     ],
     "thresholds_provisional": true,
-    "summary": "2 of 6 stress confirmations active."
+    "summary": "1 of 6 stress confirmations active."
   },
   "berkshire_positioning": {
     "source": "Berkshire Hathaway official Q2 2026 report",
@@ -918,11 +917,11 @@
       "unit": "basis points",
       "explanation": "Curve is positive, but partly because long yields remain elevated",
       "source": "FRED",
-      "observation_date": "2026-12-11",
+      "observation_date": "2026-12-14",
       "scored": true,
       "yield_curve_regime": {
-        "spread_2s10s_bp": 15.0,
-        "spread_3m10y_bp": 51.0,
+        "spread_2s10s_bp": 14.0,
+        "spread_3m10y_bp": 47.0,
         "deepest_2s10s_inversion_bp": -241.0,
         "deepest_3m10y_inversion_bp": -189.0,
         "inversion_start_date": "2022-07-06",
@@ -930,106 +929,106 @@
         "months_since_uninversion": 27,
         "curve_phase": "positive_no_recent_inversion",
         "steepening_type": "neutral_or_mixed",
-        "delta_2y_20d_bp": 5.0,
-        "delta_10y_20d_bp": -5.0,
+        "delta_2y_20d_bp": -12.0,
+        "delta_10y_20d_bp": -22.0,
         "spread_change_20d_bp": -10.0,
         "treasury_yields": {
-          "DGS1": 4.7,
-          "DGS2": 4.78,
-          "DGS5": 4.78,
-          "DGS10": 4.93,
-          "DGS30": 5.3
+          "DGS1": 4.69,
+          "DGS2": 4.74,
+          "DGS5": 4.73,
+          "DGS10": 4.88,
+          "DGS30": 5.26
         }
       },
       "treasury_curve": {
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "mixed_dates": false,
         "tenors": [
           {
             "label": "1M",
             "series_id": "DGS1MO",
             "yield": 4.29,
-            "observation_date": "2026-12-10"
+            "observation_date": "2026-12-11"
           },
           {
             "label": "3M",
             "series_id": "DGS3MO",
-            "yield": 4.36,
-            "observation_date": "2026-12-10"
+            "yield": 4.37,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "6M",
             "series_id": "DGS6MO",
-            "yield": 4.54,
-            "observation_date": "2026-12-10"
+            "yield": 4.55,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "1Y",
             "series_id": "DGS1",
-            "yield": 4.7,
-            "observation_date": "2026-12-10"
+            "yield": 4.69,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "2Y",
             "series_id": "DGS2",
-            "yield": 4.78,
-            "observation_date": "2026-12-10"
+            "yield": 4.74,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "3Y",
             "series_id": "DGS3",
-            "yield": 4.75,
-            "observation_date": "2026-12-10"
+            "yield": 4.72,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "5Y",
             "series_id": "DGS5",
-            "yield": 4.78,
-            "observation_date": "2026-12-10"
+            "yield": 4.73,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "7Y",
             "series_id": "DGS7",
-            "yield": 4.84,
-            "observation_date": "2026-12-10"
+            "yield": 4.8,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "10Y",
             "series_id": "DGS10",
-            "yield": 4.93,
-            "observation_date": "2026-12-10"
+            "yield": 4.88,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "20Y",
             "series_id": "DGS20",
-            "yield": 5.35,
-            "observation_date": "2026-12-10"
+            "yield": 5.3,
+            "observation_date": "2026-12-11"
           },
           {
             "label": "30Y",
             "series_id": "DGS30",
-            "yield": 5.3,
-            "observation_date": "2026-12-10"
+            "yield": 5.26,
+            "observation_date": "2026-12-11"
           }
         ],
         "spreads": [
           {
             "id": "10Y_3M",
             "label": "10Y - 3M",
-            "percentage_points": 0.57,
-            "basis_points": 57.0
+            "percentage_points": 0.51,
+            "basis_points": 51.0
           },
           {
             "id": "10Y_2Y",
             "label": "10Y - 2Y",
-            "percentage_points": 0.15,
-            "basis_points": 15.0
+            "percentage_points": 0.14,
+            "basis_points": 14.0
           },
           {
             "id": "30Y_5Y",
             "label": "30Y - 5Y",
-            "percentage_points": 0.52,
-            "basis_points": 52.0
+            "percentage_points": 0.53,
+            "basis_points": 53.0
           },
           {
             "id": "30Y_2Y",
@@ -1040,67 +1039,67 @@
           {
             "id": "30Y_10Y",
             "label": "30Y - 10Y",
-            "percentage_points": 0.37,
-            "basis_points": 37.0
+            "percentage_points": 0.38,
+            "basis_points": 38.0
           }
         ],
         "shape": "normal_upward",
         "shape_rule": "steep requires 10Y-3M >= 100 bp plus upward 30Y-5Y slope; otherwise positive upward curves are normal_upward",
         "dynamics": {
           "1M": {
-            "1D": -1.0,
-            "5D": 0.0,
-            "20D": 24.0
+            "1D": 0.0,
+            "5D": 1.0,
+            "20D": 17.0
           },
           "3M": {
-            "1D": -2.0,
-            "5D": 2.0,
-            "20D": 6.0
-          },
-          "6M": {
-            "1D": 0.0,
-            "5D": 2.0,
-            "20D": 16.0
-          },
-          "1Y": {
-            "1D": 0.0,
-            "5D": -1.0,
-            "20D": 14.0
-          },
-          "2Y": {
-            "1D": 0.0,
-            "5D": -8.0,
+            "1D": 1.0,
+            "5D": 3.0,
             "20D": 5.0
           },
-          "3Y": {
+          "6M": {
             "1D": 1.0,
-            "5D": -14.0,
-            "20D": 1.0
+            "5D": 4.0,
+            "20D": 13.0
+          },
+          "1Y": {
+            "1D": -1.0,
+            "5D": 2.0,
+            "20D": 4.0
+          },
+          "2Y": {
+            "1D": -4.0,
+            "5D": -5.0,
+            "20D": -12.0
+          },
+          "3Y": {
+            "1D": -3.0,
+            "5D": -9.0,
+            "20D": -18.0
           },
           "5Y": {
-            "1D": 0.0,
-            "5D": -14.0,
-            "20D": -3.0
+            "1D": -5.0,
+            "5D": -12.0,
+            "20D": -22.0
           },
           "7Y": {
-            "1D": 0.0,
-            "5D": -15.0,
-            "20D": -5.0
+            "1D": -4.0,
+            "5D": -11.0,
+            "20D": -22.0
           },
           "10Y": {
-            "1D": 1.0,
-            "5D": -15.0,
-            "20D": -5.0
+            "1D": -5.0,
+            "5D": -13.0,
+            "20D": -22.0
           },
           "20Y": {
-            "1D": 0.0,
+            "1D": -5.0,
             "5D": -12.0,
-            "20D": -4.0
+            "20D": -18.0
           },
           "30Y": {
-            "1D": -1.0,
-            "5D": -12.0,
-            "20D": -5.0
+            "1D": -4.0,
+            "5D": -11.0,
+            "20D": -17.0
           }
         },
         "movement": "mixed",
@@ -1334,7 +1333,7 @@
         "history_start_date": "1976-06-01",
         "today": {
           "value": 14.000000000000002,
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "display": "+14 bp"
         },
         "recession_2020": {
@@ -1687,12 +1686,12 @@
       "id": "vix",
       "name": "VIX",
       "category": "Market Fragility / Stress",
-      "value": 26.23,
-      "display_value": "26.23 close | 20D avg 23.99 | 20D change +7.53",
+      "value": 23.25,
+      "display_value": "23.25 close | 20D avg 24.18 | 20D change +3.95",
       "unit": "index",
       "explanation": "Market-volatility context",
       "source": "FRED",
-      "observation_date": "2026-12-10",
+      "observation_date": "2026-12-11",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1703,9 +1702,9 @@
         "series_id": "VIXCLS",
         "history_start_date": "1990-01-02",
         "today": {
-          "value": 26.23,
-          "date": "2026-12-10",
-          "display": "26.23"
+          "value": 23.25,
+          "date": "2026-12-11",
+          "display": "23.25"
         },
         "recession_2020": {
           "value": 82.69,
@@ -2150,7 +2149,7 @@
     ],
     "validation": {
       "validation_status": "pass",
-      "validated_at": "2026-12-12T06:57:27.971474Z",
+      "validated_at": "2026-12-15T11:12:49.200454Z",
       "method": "registered_api_aggregates_and_corrected_mappings"
     }
   },
@@ -2270,10 +2269,6 @@
         "state": "Stable",
         "history": [
           {
-            "date": "2026-10-29",
-            "value": 2.47
-          },
-          {
             "date": "2026-10-30",
             "value": 2.46
           },
@@ -2388,6 +2383,10 @@
           {
             "date": "2026-12-11",
             "value": 2.09
+          },
+          {
+            "date": "2026-12-14",
+            "value": 2.07
           }
         ]
       },
@@ -2401,10 +2400,6 @@
         "release_day_marker": false,
         "state": "Stable",
         "history": [
-          {
-            "date": "2026-10-29",
-            "value": 2.23
-          },
           {
             "date": "2026-10-30",
             "value": 2.22
@@ -2519,6 +2514,10 @@
           },
           {
             "date": "2026-12-11",
+            "value": 2.09
+          },
+          {
+            "date": "2026-12-14",
             "value": 2.09
           }
         ]
