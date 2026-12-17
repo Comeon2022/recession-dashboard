@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T22:04:45Z",
+  "generated_at": "2026-12-17T18:51:32Z",
   "score_model_version": 2,
   "country": "United States",
-  "total_score": 10,
+  "total_score": 12,
   "max_score": 24,
-  "risk_score": 42,
+  "risk_score": 50,
   "regime": "Slowdown",
   "summary": "Labor-market weakness is visible, while housing, credit, and market-fragility indicators add context to the cycle.",
   "yield_curve_regime": {
@@ -413,10 +413,9 @@
   },
   "current_stress": {
     "version": "v1",
-    "state": "Early Stress",
-    "active_confirmations": 2,
+    "state": "Calm / No Break",
+    "active_confirmations": 1,
     "active_signal_ids": [
-      "volatility-release",
       "credit-conditions-confirmation"
     ],
     "market_confirmation_active": true,
@@ -424,14 +423,14 @@
       {
         "id": "volatility-release",
         "name": "Volatility Release",
-        "state": "stress",
-        "value": 25.4,
-        "display_value": "25.40 | 20D avg 24.27 | 20D change -0.06",
+        "state": "watch",
+        "value": 23.77,
+        "display_value": "23.77 | 20D avg 24.23 | 20D change -0.79",
         "explanation": "VIX release relative to its level and 20-day baseline.",
-        "observation_date": "2026-12-15",
+        "observation_date": "2026-12-16",
         "market_confirmation": true,
-        "average20": 24.265,
-        "change20": -0.060000000000002274
+        "average20": 24.2255,
+        "change20": -0.7899999999999991
       },
       {
         "id": "financial-stress-confirmation",
@@ -457,12 +456,12 @@
         "id": "claims-acceleration",
         "name": "Claims Acceleration",
         "state": "calm",
-        "value": 191750.0,
-        "display_value": "191,750 | 13W change -7.0%",
+        "value": 187000.0,
+        "display_value": "187,000 | 13W change -8.3%",
         "explanation": "Four-week claims average compared with its 13-weeks-ago average.",
-        "observation_date": "2026-12-05",
-        "prior_average": 206250.0,
-        "percent_change": -7.030303030303031
+        "observation_date": "2026-12-12",
+        "prior_average": 204000.0,
+        "percent_change": -8.333333333333337
       },
       {
         "id": "sahm-confirmation",
@@ -486,7 +485,7 @@
       }
     ],
     "thresholds_provisional": true,
-    "summary": "2 of 6 stress confirmations active."
+    "summary": "1 of 6 stress confirmations active."
   },
   "berkshire_positioning": {
     "source": "Berkshire Hathaway official Q2 2026 report",
@@ -534,10 +533,10 @@
     {
       "id": "housing",
       "name": "Housing",
-      "score": 3,
+      "score": 5,
       "max_score": 6,
-      "risk_score": 50,
-      "regime": "Slowdown"
+      "risk_score": 83,
+      "regime": "Recessionary"
     },
     {
       "id": "mortgage-household-credit",
@@ -665,18 +664,18 @@
       "id": "initial-claims",
       "name": "Initial Claims",
       "category": "Labor",
-      "value": 193000.0,
-      "display_value": "193,000",
+      "value": 181000.0,
+      "display_value": "181,000",
       "unit": "claims",
       "explanation": "No broad layoff wave yet",
       "source": "FRED",
-      "observation_date": "2026-12-05",
+      "observation_date": "2026-12-12",
       "scored": true,
       "trend_metrics": {
-        "Latest claims": "193,000",
-        "4-week average": "191,750",
-        "4-week avg 13 weeks ago": "206,250",
-        "13-week change": "-7.0%"
+        "Latest claims": "181,000",
+        "4-week average": "187,000",
+        "4-week avg 13 weeks ago": "204,000",
+        "13-week change": "-8.3%"
       },
       "score": 0,
       "risk_score": 0,
@@ -687,9 +686,9 @@
         "series_id": "ICSA",
         "history_start_date": "1967-01-07",
         "today": {
-          "value": 193000.0,
-          "date": "2026-12-05",
-          "display": "193,000"
+          "value": 181000.0,
+          "date": "2026-12-12",
+          "display": "181,000"
         },
         "recession_2020": {
           "value": 6137000.0,
@@ -913,12 +912,12 @@
       "id": "yield-curve",
       "name": "Yield Curve 2s10s",
       "category": "Rates",
-      "value": 17.0,
-      "display_value": "+17 bp · positive_no_recent_inversion / neutral_or_mixed",
+      "value": 19.0,
+      "display_value": "+19 bp · positive_no_recent_inversion / neutral_or_mixed",
       "unit": "basis points",
       "explanation": "Curve is positive, but partly because long yields remain elevated",
       "source": "FRED",
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "scored": true,
       "yield_curve_regime": {
         "spread_2s10s_bp": 17.0,
@@ -1358,15 +1357,15 @@
       "id": "housing-starts",
       "name": "Housing Starts",
       "category": "Housing",
-      "value": 1.309,
-      "display_value": "1.31M annualized",
+      "value": 1.191,
+      "display_value": "1.19M annualized",
       "unit": "millions of units",
       "explanation": "Construction remains active but below a stronger expansion pace",
       "source": "FRED",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "scored": true,
-      "score": 1,
-      "risk_score": 50,
+      "score": 2,
+      "risk_score": 100,
       "historical_comparison": {
         "method": "recession_stress_extreme",
         "metric": "level",
@@ -1374,9 +1373,9 @@
         "series_id": "HOUST",
         "history_start_date": "1959-01-01",
         "today": {
-          "value": 1309.0,
-          "date": "2026-10-01",
-          "display": "1.31M"
+          "value": 1191.0,
+          "date": "2026-11-01",
+          "display": "1.19M"
         },
         "recession_2020": {
           "value": 936.0,
@@ -1399,15 +1398,15 @@
       "id": "building-permits",
       "name": "Building Permits",
       "category": "Housing",
-      "value": 1.297,
-      "display_value": "1.30M annualized",
+      "value": 1.191,
+      "display_value": "1.19M annualized",
       "unit": "millions of units",
       "explanation": "Permitting is softer than a healthy housing cycle",
       "source": "FRED",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "scored": true,
-      "score": 1,
-      "risk_score": 50,
+      "score": 2,
+      "risk_score": 100,
       "historical_comparison": {
         "method": "recession_stress_extreme",
         "metric": "level",
@@ -1415,9 +1414,9 @@
         "series_id": "PERMIT",
         "history_start_date": "1960-01-01",
         "today": {
-          "value": 1297.0,
-          "date": "2026-10-01",
-          "display": "1.30M"
+          "value": 1191.0,
+          "date": "2026-11-01",
+          "display": "1.19M"
         },
         "recession_2020": {
           "value": 1079.0,
@@ -1604,12 +1603,12 @@
       "id": "mortgage-rate-30y",
       "name": "30Y Mortgage Rate",
       "category": "Mortgage / Household Credit",
-      "value": 7.23,
-      "display_value": "7.23%",
+      "value": 7.15,
+      "display_value": "7.15%",
       "unit": "percent",
       "explanation": "Financing-cost context; a high rate alone does not add recession points",
       "source": "FRED",
-      "observation_date": "2026-12-10",
+      "observation_date": "2026-12-17",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1620,8 +1619,8 @@
         "series_id": "MORTGAGE30US",
         "history_start_date": "1971-04-02",
         "today": {
-          "value": 7.23,
-          "date": "2026-12-10",
+          "value": 7.15,
+          "date": "2026-12-17",
           "display": "7.2%"
         },
         "recession_2020": {
@@ -1687,12 +1686,12 @@
       "id": "vix",
       "name": "VIX",
       "category": "Market Fragility / Stress",
-      "value": 25.4,
-      "display_value": "25.40 close | 20D avg 24.27 | 20D change -0.06",
+      "value": 23.77,
+      "display_value": "23.77 close | 20D avg 24.23 | 20D change -0.79",
       "unit": "index",
       "explanation": "Market-volatility context",
       "source": "FRED",
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1703,9 +1702,9 @@
         "series_id": "VIXCLS",
         "history_start_date": "1990-01-02",
         "today": {
-          "value": 25.4,
-          "date": "2026-12-15",
-          "display": "25.40"
+          "value": 23.77,
+          "date": "2026-12-16",
+          "display": "23.77"
         },
         "recession_2020": {
           "value": 82.69,
@@ -2150,7 +2149,7 @@
     ],
     "validation": {
       "validation_status": "pass",
-      "validated_at": "2026-12-16T22:04:47.143552Z",
+      "validated_at": "2026-12-17T18:51:33.911062Z",
       "method": "registered_api_aggregates_and_corrected_mappings"
     }
   },
