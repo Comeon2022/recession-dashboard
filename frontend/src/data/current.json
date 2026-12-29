@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:40:46Z",
+  "generated_at": "2026-12-29T21:04:48Z",
   "score_model_version": 2,
   "country": "United States",
   "total_score": 12,
@@ -424,13 +424,13 @@
         "id": "volatility-release",
         "name": "Volatility Release",
         "state": "calm",
-        "value": 14.82,
-        "display_value": "14.82 | 20D avg 20.74 | 20D change -11.98",
+        "value": 15.43,
+        "display_value": "15.43 | 20D avg 20.32 | 20D change -8.33",
         "explanation": "VIX release relative to its level and 20-day baseline.",
-        "observation_date": "2026-12-24",
+        "observation_date": "2026-12-28",
         "market_confirmation": true,
-        "average20": 20.7365,
-        "change20": -11.98
+        "average20": 20.32,
+        "change20": -8.330000000000002
       },
       {
         "id": "financial-stress-confirmation",
@@ -1686,12 +1686,12 @@
       "id": "vix",
       "name": "VIX",
       "category": "Market Fragility / Stress",
-      "value": 14.82,
-      "display_value": "14.82 close | 20D avg 20.74 | 20D change -11.98",
+      "value": 15.43,
+      "display_value": "15.43 close | 20D avg 20.32 | 20D change -8.33",
       "unit": "index",
       "explanation": "Market-volatility context",
       "source": "FRED",
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-28",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1702,9 +1702,9 @@
         "series_id": "VIXCLS",
         "history_start_date": "1990-01-02",
         "today": {
-          "value": 14.82,
-          "date": "2026-12-24",
-          "display": "14.82"
+          "value": 15.43,
+          "date": "2026-12-28",
+          "display": "15.43"
         },
         "recession_2020": {
           "value": 82.69,
@@ -2149,7 +2149,7 @@
     ],
     "validation": {
       "validation_status": "pass",
-      "validated_at": "2026-12-28T23:40:47.716455Z",
+      "validated_at": "2026-12-29T21:04:49.602855Z",
       "method": "registered_api_aggregates_and_corrected_mappings"
     }
   },
