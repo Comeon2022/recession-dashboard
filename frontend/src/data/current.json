@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:47:05Z",
+  "generated_at": "2026-12-31T20:47:52Z",
   "score_model_version": 2,
   "country": "United States",
   "total_score": 12,
@@ -424,13 +424,13 @@
         "id": "volatility-release",
         "name": "Volatility Release",
         "state": "calm",
-        "value": 15.55,
-        "display_value": "15.55 | 20D avg 20.01 | 20D change -6.30",
+        "value": 16.82,
+        "display_value": "16.82 | 20D avg 19.89 | 20D change -2.26",
         "explanation": "VIX release relative to its level and 20-day baseline.",
-        "observation_date": "2026-12-29",
+        "observation_date": "2026-12-30",
         "market_confirmation": true,
-        "average20": 20.005000000000003,
-        "change20": -6.300000000000001
+        "average20": 19.892000000000003,
+        "change20": -2.259999999999998
       },
       {
         "id": "financial-stress-confirmation",
@@ -456,12 +456,12 @@
         "id": "claims-acceleration",
         "name": "Claims Acceleration",
         "state": "calm",
-        "value": 184500.0,
-        "display_value": "184,500 | 13W change -8.9%",
+        "value": 186250.0,
+        "display_value": "186,250 | 13W change -7.1%",
         "explanation": "Four-week claims average compared with its 13-weeks-ago average.",
-        "observation_date": "2026-12-19",
-        "prior_average": 202500.0,
-        "percent_change": -8.888888888888891
+        "observation_date": "2026-12-26",
+        "prior_average": 200500.0,
+        "percent_change": -7.107231920199498
       },
       {
         "id": "sahm-confirmation",
@@ -563,8 +563,10 @@
       "regime": "Context"
     }
   ],
-  "data_status": "ok",
-  "warnings": [],
+  "data_status": "partial",
+  "warnings": [
+    "shiller-cape: official Yale unavailable; sample value retained (observation 2026-09-01 is stale for monthly data (121 days old))"
+  ],
   "indicators": [
     {
       "id": "payrolls",
@@ -664,18 +666,18 @@
       "id": "initial-claims",
       "name": "Initial Claims",
       "category": "Labor",
-      "value": 181000.0,
-      "display_value": "181,000",
+      "value": 188000.0,
+      "display_value": "188,000",
       "unit": "claims",
       "explanation": "No broad layoff wave yet",
       "source": "FRED",
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-26",
       "scored": true,
       "trend_metrics": {
-        "Latest claims": "181,000",
-        "4-week average": "184,500",
-        "4-week avg 13 weeks ago": "202,500",
-        "13-week change": "-8.9%"
+        "Latest claims": "188,000",
+        "4-week average": "186,250",
+        "4-week avg 13 weeks ago": "200,500",
+        "13-week change": "-7.1%"
       },
       "score": 0,
       "risk_score": 0,
@@ -686,9 +688,9 @@
         "series_id": "ICSA",
         "history_start_date": "1967-01-07",
         "today": {
-          "value": 181000.0,
-          "date": "2026-12-19",
-          "display": "181,000"
+          "value": 188000.0,
+          "date": "2026-12-26",
+          "display": "188,000"
         },
         "recession_2020": {
           "value": 6137000.0,
@@ -1603,12 +1605,12 @@
       "id": "mortgage-rate-30y",
       "name": "30Y Mortgage Rate",
       "category": "Mortgage / Household Credit",
-      "value": 7.21,
-      "display_value": "7.21%",
+      "value": 7.25,
+      "display_value": "7.25%",
       "unit": "percent",
       "explanation": "Financing-cost context; a high rate alone does not add recession points",
       "source": "FRED",
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-31",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1619,8 +1621,8 @@
         "series_id": "MORTGAGE30US",
         "history_start_date": "1971-04-02",
         "today": {
-          "value": 7.21,
-          "date": "2026-12-24",
+          "value": 7.25,
+          "date": "2026-12-31",
           "display": "7.2%"
         },
         "recession_2020": {
@@ -1686,12 +1688,12 @@
       "id": "vix",
       "name": "VIX",
       "category": "Market Fragility / Stress",
-      "value": 15.55,
-      "display_value": "15.55 close | 20D avg 20.01 | 20D change -6.30",
+      "value": 16.82,
+      "display_value": "16.82 close | 20D avg 19.89 | 20D change -2.26",
       "unit": "index",
       "explanation": "Market-volatility context",
       "source": "FRED",
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "scored": false,
       "score": null,
       "risk_score": null,
@@ -1702,9 +1704,9 @@
         "series_id": "VIXCLS",
         "history_start_date": "1990-01-02",
         "today": {
-          "value": 15.55,
-          "date": "2026-12-29",
-          "display": "15.55"
+          "value": 16.82,
+          "date": "2026-12-30",
+          "display": "16.82"
         },
         "recession_2020": {
           "value": 82.69,
@@ -1856,19 +1858,19 @@
       "id": "shiller-cape",
       "name": "Shiller CAPE",
       "category": "Valuation / Bubble Risk",
-      "value": 40.575838200376445,
-      "display_value": "40.6 | 99th percentile | median 16.6",
+      "value": 30.0,
+      "display_value": "30.0 | 90th percentile | median 16.8",
       "unit": "ratio",
       "explanation": "Long-run valuation context from Robert Shiller / Yale; not an imminent-crash signal",
-      "source": "Robert Shiller / Yale",
-      "source_status": "live",
-      "observation_date": "2026-09-01",
+      "source": "Manual / Robert Shiller, Yale",
+      "source_status": "fallback",
+      "observation_date": "2026-06-01",
       "scored": false,
       "methodology": "Cyclically adjusted price/earnings ratio from the official Yale Shiller data workbook",
-      "reference_month": "September 2026",
-      "historical_percentile": 98.9,
-      "percentile_label": "Historically Extreme",
-      "long_run_median": 16.6,
+      "reference_month": "June 2026",
+      "historical_percentile": 90.0,
+      "percentile_label": "Extreme",
+      "long_run_median": 16.8,
       "score": null,
       "risk_score": null,
       "historical_comparison": {
@@ -2149,7 +2151,7 @@
     ],
     "validation": {
       "validation_status": "pass",
-      "validated_at": "2026-12-30T23:47:07.066695Z",
+      "validated_at": "2026-12-31T20:47:53.962998Z",
       "method": "registered_api_aggregates_and_corrected_mappings"
     }
   },
